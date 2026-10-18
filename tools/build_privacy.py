@@ -90,7 +90,7 @@ def main():
     )
     page = (SITE / "tools" / "privacy.template.html").read_text(encoding="utf-8")
     page = page.replace("{{TITLE}}", html.escape(title)).replace("{{UPDATED}}", html.escape(updated)).replace("{{BODY}}", body)
-    (SITE / "privacy.html").write_text(page, encoding="utf-8")
+    (SITE / "public" / "privacy.html").write_text(page, encoding="utf-8")
     print("wrote privacy.html,", updated)
 
 
