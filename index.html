@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashwheel, a home screen for Android car stereos</title>
+<meta name="description" content="Dashwheel replaces the home screen on Android car stereos: map, music and your car's data on one screen. Free, no ads, no account.">
+<meta name="theme-color" content="#151513">
+<link rel="icon" href="img/logo.png">
+<meta property="og:title" content="Dashwheel">
+<meta property="og:description" content="A home screen for Android car stereos. Free, no ads, no account.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/logo.png" alt="">Dashwheel</a>
+    <nav>
+      <a href="#download">Download</a>
+      <a class="hide-s" href="#units">Stereos</a>
+      <a class="hide-s" href="#faq">FAQ</a>
+      <a href="https://github.com/deviloufr-ai/Dashwheel/wiki">Wiki</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap intro">
+  <div>
+    <h1>A better home screen for your Android car stereo.</h1>
+    <p>Dashwheel puts the map, your music and what the car is doing on one screen, arranged the way you like. The stock launcher on most of these units is a grid of icons. This is what I wanted instead.</p>
+    <p>It's free. No ads, no account, and root isn't needed.</p>
+    <div class="dl">
+      <a class="btn" id="apk" href="https://github.com/deviloufr-ai/Dashwheel/releases/latest">Download the APK</a>
+      <span class="release" id="release">Android 9 and up</span>
+    </div>
+    <p class="small">The Google Play version is in testing.</p>
+  </div>
+  <figure>
+    <div class="screen"><img src="img/home.webp" width="1280" height="720" alt="Dashwheel home screen with the map, next turn, music, fuel prices and fuel log"></div>
+    <figcaption>Home screen on a ROCO K706. The screenshots on this page are from my unit, in demo mode.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="sub">Up to seven dashboards you swipe between. Each one is a grid you fill with widgets or apps, any size you want.</p>
+    <div class="shots">
+      <figure>
+        <div class="screen"><img src="img/car_problems.webp" loading="lazy" width="1280" height="720" alt="Car problems page showing a faulty brake light on a picture of the car"></div>
+        <figcaption><b>Fault codes you can read.</b> With a cheap ELM327 OBD adapter, problems show up on a picture of your car with a short explanation of what to check. The explanations come from Google Gemini, with a free key you add yourself.</figcaption>
+      </figure>
+      <figure>
+        <div class="screen"><img src="img/car_data.webp" loading="lazy" width="1280" height="720" alt="Gauges for rpm, speed, coolant, battery, load and throttle"></div>
+        <figcaption><b>Live data.</b> RPM, coolant, battery voltage, tyre pressures, and whatever else your car reports. Some stereos also pass on doors, fuel level and the outside temperature from the CAN box.</figcaption>
+      </figure>
+      <figure>
+        <div class="screen"><img src="img/media.webp" loading="lazy" width="1280" height="720" alt="Media page with player, quick dial and notifications"></div>
+        <figcaption><b>Your phone on the big screen.</b> The Companion app sends calls, messages and calendar events to the car over your phone's hotspot. Nothing goes through the internet.</figcaption>
+      </figure>
+      <figure>
+        <div class="screen"><img src="img/add_widget.webp" loading="lazy" width="1280" height="720" alt="Adding a widget: speed, compass and trip computer"></div>
+        <figcaption><b>Make it yours.</b> Pick from 55+ widgets and preview each one before adding it. Most come in several designs, and there are skins that change the whole look.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Also in there</h2>
+    <p class="sub">The things people ask about most.</p>
+    <ul class="also">
+      <li><b>Built-in map and directions</b><span>Free 3D map with spoken turn-by-turn. Or show the next turn from Google Maps or Waze on any tile.</span></li>
+      <li><b>Steering-wheel buttons</b><span>Press a button, pick what it does.</span></li>
+      <li><b>Spoken alerts</b><span>Low tyre, service due, a new fault code. Read out so you don't have to look.</span></li>
+      <li><b>Servicing reminders</b><span>Oil, filters and inspection dates, following your mileage.</span></li>
+      <li><b>Volume follows speed</b><span>You set the curve.</span></li>
+      <li><b>Fuel prices nearby</b><span>Speed limits and speed cameras from OpenStreetMap too.</span></li>
+      <li><b>Apps side by side</b><span>Split screen, or an app running inside a tile.</span></li>
+      <li><b>Day and night</b><span>Switches with your headlights, the sun or set times.</span></li>
+      <li><b>Upright screens</b><span>Tesla-style portrait units get their own layouts.</span></li>
+      <li><b>Where's my car</b><span>Your phone remembers where you parked.</span></li>
+      <li><b>Tasker support</b><span>Other apps can switch dashboards and react to the ignition.</span></li>
+      <li><b>11 languages</b><span>English, French, German, Spanish, Italian, Dutch, Polish, Portuguese, Russian, Hungarian, Lithuanian.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="units">
+  <div class="wrap">
+    <h2>Will it run on my stereo?</h2>
+    <p class="sub">If it runs Android 9 or newer, Dashwheel works as a launcher. On the units below it also talks to the firmware: ignition, wheel keys, the CAN box, the stereo's own Bluetooth phone.</p>
+    <table>
+      <thead><tr><th>Firmware</th><th>Sold as</th><th>Support</th></tr></thead>
+      <tbody>
+        <tr><td>QF</td><td>Hizpo, ROCO K706 (UIS7862, UIS8581a)</td><td><span class="ok">Tested daily</span></td></tr>
+        <tr><td>FYT / SYU</td><td>Joying, Atoto, Mekede, Junsun, Idoing, Isudar, NaviFly, Sinosmart, Winca, DUDU</td><td>Full, needs testers</td></tr>
+        <tr><td>Microntek, HCT</td><td>Dasaita, Xtrons PX5 / PX6, Eonon, Pumpkin, Erisin</td><td>Full, needs testers</td></tr>
+        <tr><td>Topway, Reglink, Allwinner, Nowadays</td><td>TS10, TS18, AC8227L, AC8257, T3, T8, K4811</td><td>Basics</td></tr>
+        <tr><td>Anything else</td><td>Plain Android stereos, tablets, phones</td><td>Launcher only</td></tr>
+      </tbody>
+    </table>
+    <p class="small" style="margin-top:16px">Got one of these? In the app, Settings &gt; About &gt; Report how it works sends me your model and firmware. Details are on the <a href="https://github.com/deviloufr-ai/Dashwheel/wiki/Supported-Head-Units">wiki</a>.</p>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2>Download</h2>
+    <p class="sub">Same app, two editions.</p>
+    <div class="two">
+      <div>
+        <h3>From GitHub</h3>
+        <p>The full version. It updates itself, on a stable or a beta channel.</p>
+        <ul>
+          <li>Includes the extras for rooted units and Shizuku</li>
+          <li>Can replace the stereo's own pop-ups, volume bar and boot logo, where the firmware allows it</li>
+        </ul>
+        <a class="btn" id="apk2" href="https://github.com/deviloufr-ai/Dashwheel/releases/latest">Download the APK</a>
+        <p class="small" style="margin:12px 0 0">Phone app: <a id="companion" href="https://github.com/deviloufr-ai/Dashwheel/releases/latest">dashwheel-companion.apk</a></p>
+      </div>
+      <div>
+        <h3>Google Play <span class="note">in testing</span></h3>
+        <p>Same app without the root features, updated by the Play Store. Google needs a group of testers before it can be listed publicly.</p>
+        <ul>
+          <li>Dashboards, widgets, skins, OBD, map and fault codes are all there</li>
+          <li>The Companion app will be on Play too</li>
+        </ul>
+        <a class="btn plain" href="mailto:devilangellus@gmail.com?subject=Dashwheel%20Play%20test">Email me to join the test</a>
+      </div>
+    </div>
+    <h3 style="margin:40px 0 4px;font-size:20px">Installing</h3>
+    <ol class="steps">
+      <li>Download the APK on the stereo (or copy it over on a USB stick) and open it.</li>
+      <li>When Android asks, set Dashwheel as the Home app.</li>
+      <li>Follow the short setup. The OBD adapter, Companion app and Gemini key are all optional.</li>
+    </ol>
+    <p class="small">Stuck? See <a href="https://github.com/deviloufr-ai/Dashwheel/wiki/Installation-and-Updates">installation</a> and <a href="https://github.com/deviloufr-ai/Dashwheel/wiki/Troubleshooting">troubleshooting</a> on the wiki.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <h2>Questions</h2>
+    <h3>Do I need root?</h3>
+    <p>No. A few extras appear only when the unit allows them, like taking over the stereo's own call pop-up or running Google Maps inside a tile. The <a href="https://github.com/deviloufr-ai/Dashwheel/wiki/Root-and-PMPatch3">wiki has the full list</a>.</p>
+    <h3>Will my other apps still work?</h3>
+    <p>Yes. Maps, Waze, Spotify, the radio app and everything else keep working. You can put them on a dashboard or open them from the app drawer.</p>
+    <h3>Which OBD adapter?</h3>
+    <p>Any ELM327 Bluetooth adapter, or a USB one. You don't need one to use Dashwheel, only for the car data.</p>
+    <h3>Does it work with an iPhone?</h3>
+    <p>Mostly. The Companion app is Android only, so you won't get phone notifications or messages on the stereo. Everything else works, and on QF units like the K706 calls still show up through the stereo's own Bluetooth.</p>
+    <h3>Is my data sent anywhere?</h3>
+    <p>Not to me. There's no account, no analytics and no server of mine. Features like weather ask a public service for your area. The <a href="privacy.html">privacy policy</a> lists every one.</p>
+    <h3>Why is it free?</h3>
+    <p>I built it for my own car and figured other people have the same stereo problem. If you want to help, a coffee on Ko-fi pays for test hardware.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <h2>Who makes it</h2>
+    <div>
+      <p>I'm Alexandre, and I make Dashwheel on my own in France. It started on a ROCO K706 in a 2011 Citroën C4 Picasso, and that's still where new versions get tested before they reach the stable channel.</p>
+      <p>Found a bug, or have a unit that isn't listed? <a href="https://github.com/deviloufr-ai/Dashwheel/issues/new/choose">Open an issue on GitHub</a>. If Dashwheel saves you from your stock launcher, you can <a href="https://ko-fi.com/deviloufr">buy me a coffee</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Alexandre Leblanc. Dashwheel is free to use.</span>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/deviloufr-ai/Dashwheel">GitHub</a>
+      <a href="https://github.com/deviloufr-ai/Dashwheel/blob/main/LICENSE">License</a>
+      <a href="https://deviloufr-ai.github.io/alexandreleblanc.github.io/">Branded builds</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Point the download buttons straight at the latest stable APK and show its version.
+  fetch('https://api.github.com/repos/deviloufr-ai/Dashwheel/releases/latest')
+    .then((r) => r.ok ? r.json() : Promise.reject())
+    .then((rel) => {
+      const apk = rel.assets.find((a) => /^Dashwheel-.*\.apk$/.test(a.name));
+      const comp = rel.assets.find((a) => a.name === 'dashwheel-companion.apk');
+      if (apk) {
+        document.getElementById('apk').href = apk.browser_download_url;
+        document.getElementById('apk2').href = apk.browser_download_url;
+        const mb = Math.round(apk.size / 1048576);
+        const date = new Date(rel.published_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+        document.getElementById('release').textContent = `${rel.tag_name.replace(/^v/, 'Version ')}, ${date}, ${mb} MB`;
+      }
+      if (comp) document.getElementById('companion').href = comp.browser_download_url;
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
